@@ -6,8 +6,8 @@ application:
       backend: http://risuai:6001/
 services:
   risuai:
-    # upstream: ghcr.io/kwaroran/risuai:v2026.12.242
-    image: ghcr.1ms.run/kwaroran/risuai:v2026.12.242
+    # upstream: ghcr.io/kwaroran/risuai:v2026.12.244
+    image: ghcr.1ms.run/kwaroran/risuai:v2026.12.244
     binds:
       - /lzcapp/var/save:/app/save
 usage: |
